@@ -92,7 +92,9 @@ function Editor(props) {
 
 
 
-    
+    const addSum = (a, b) => {
+        return a + b;
+    }
     
     //for getting text value
     const textChange = (e)=>{
